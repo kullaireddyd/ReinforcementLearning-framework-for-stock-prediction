@@ -1,0 +1,13 @@
+# Core dependencies
+numpy
+pandas
+matplotlib
+yfinance
+
+# Reinforcement Learning
+gymnasium
+stable-baselines3
+
+# Evaluation and Visualization
+tensorboard
+

@@ -1,0 +1,8 @@
+{
+  "A2C": {
+    "net_worth": 10000.0,
+    "profit": 0.0,
+    "sharpe": 0.0,
+    "algo_type": "A2C"
+  }
+}
